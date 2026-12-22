@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste</title>
+</head>
+
+<body>
+    <div componente>{{state.nome ?? '...'}}</div>
+
+    <div componente>
+        {{state.carregando ? '<span>a</span>' : 'aa'}}
+    </div>
+    <div componente>
+        {{!state.carregando ? alert(ka) : 'aa'}}
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
